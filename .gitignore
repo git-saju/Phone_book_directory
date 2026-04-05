@@ -1,3 +1,7 @@
 # Notes / docs to ignore
 Backend_SCM/Filter_Interceptor_Deep_Dive.md
 Backend_SCM/Filter_Interceptor_JWT_Notes.md
+
+
+target/
+*.properties
